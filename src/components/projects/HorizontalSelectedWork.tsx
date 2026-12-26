@@ -1,9 +1,10 @@
 import React, { useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Project } from '../../data/projects';
-import { ArrowUpRight, Github, ChevronRight } from 'lucide-react';
+import { ArrowUpRight, Github, ChevronRight, FileText } from 'lucide-react';
 import { TechIcon } from '../common/TechIcon';
 import styles from './HorizontalSelectedWork.module.css';
 
@@ -247,6 +248,16 @@ export const HorizontalSelectedWork: React.FC<HorizontalSelectedWorkProps> = ({ 
                         <ArrowUpRight size={15} />
                       </a>
                     )}
+
+                    {project.tier === 1 && project.caseStudy && (
+                      <Link
+                        to={`/projects/${project.id}`}
+                        className={styles.caseStudyLink}
+                      >
+                        <FileText size={15} />
+                        <span>CASE STUDY</span>
+                      </Link>
+                    )}
                   </div>
                 </div>
               </div>
@@ -258,7 +269,8 @@ export const HorizontalSelectedWork: React.FC<HorizontalSelectedWorkProps> = ({ 
       {/* Bottom Track Progress Indicator */}
       <div className={styles.bottomIndicator}>
         <span className={styles.progressCounter}>
-          0{currentSlide} <span className={styles.slash}>/</span> 0{projects.length}
+          {String(currentSlide).padStart(2, '0')} <span className={styles.slash}>/</span>{' '}
+          {String(projects.length).padStart(2, '0')}
         </span>
         <div className={styles.progressBar}>
           <div

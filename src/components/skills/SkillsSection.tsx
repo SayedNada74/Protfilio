@@ -12,7 +12,7 @@ interface Skill {
 const ALL_SKILLS: Skill[] = [
   // Front-End & Motion
   { name: 'React.js', category: 'frontend', level: 'Proficient', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
-  { name: 'Next.js 14', category: 'frontend', level: 'Intermediate', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg', invert: true },
+  { name: 'Next.js 15+', category: 'frontend', level: 'Proficient', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg', invert: true },
   { name: 'TypeScript', category: 'frontend', level: 'Proficient', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
   { name: 'JavaScript (ES6+)', category: 'frontend', level: 'Proficient', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
   { name: 'Tailwind CSS', category: 'frontend', level: 'Proficient', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg' },

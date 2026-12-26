@@ -265,6 +265,36 @@
   background: rgba(0, 245, 212, 0.1);
 }
 
+.footerActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.caseStudyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: var(--radius-full);
+  background: rgba(124, 92, 255, 0.12);
+  border: 1px solid rgba(124, 92, 255, 0.3);
+  font-family: var(--font-mono);
+  font-size: 0.725rem;
+  font-weight: 600;
+  color: #c4b5fd;
+  letter-spacing: 0.04em;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.caseStudyBtn:hover {
+  color: #ffffff;
+  border-color: #7c5cff;
+  background: rgba(124, 92, 255, 0.24);
+}
+
 @media (max-width: 640px) {
   .card {
     padding: 12px;
@@ -399,6 +429,19 @@
 }
 
 :global([data-theme='light']) .githubBtn:hover {
+  color: #ffffff !important;
+  background: #2c6479 !important;
+  border-color: #2c6479 !important;
+}
+
+:global([data-theme='light']) .caseStudyBtn {
+  background: rgba(44, 100, 121, 0.08) !important;
+  color: #2c6479 !important;
+  border: 1px solid rgba(44, 100, 121, 0.25) !important;
+  font-weight: 700 !important;
+}
+
+:global([data-theme='light']) .caseStudyBtn:hover {
   color: #ffffff !important;
   background: #2c6479 !important;
   border-color: #2c6479 !important;

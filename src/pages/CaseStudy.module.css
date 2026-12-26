@@ -95,8 +95,9 @@
 
 .heroImage {
   width: 100%;
-  aspect-ratio: 16/9;
-  object-fit: cover;
+  aspect-ratio: 2.1 / 1;
+  object-fit: contain;
+  background: #050508;
   border-radius: var(--radius-xl);
   border: 1px solid var(--border-subtle);
   box-shadow: 0 30px 60px rgba(0,0,0,0.3);

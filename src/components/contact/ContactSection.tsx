@@ -205,7 +205,7 @@ export const ContactSection: React.FC = () => {
 
           <div className={styles.footerCenter}>
             <span className={styles.footerDot} />
-            <span>Cairo, Egypt • All Systems Operational</span>
+            <span>Ismailia, Egypt • All Systems Operational</span>
           </div>
 
           <div className={styles.footerRight}>

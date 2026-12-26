@@ -143,7 +143,7 @@ export const CommandPalette: React.FC = () => {
         id: 'nav-all',
         group: 'Navigation',
         title: 'All Projects Catalog',
-        subtitle: 'Complete directory of 12+ web and UI/UX works',
+        subtitle: `Complete directory of ${projects.length} web and UI/UX works`,
         badge: 'Directory',
         icon: <FolderGit2 size={16} />,
         onSelect: () => scrollToSection('all-work'),

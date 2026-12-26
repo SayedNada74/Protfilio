@@ -132,15 +132,15 @@ export const CaseStudy: React.FC = () => {
             )}
             
             {/* Gallery */}
-            {(project.desktopImages || project.mobileImages) && (
+            {(project.desktopImages || project.mobileImages || (project.galleryImages && project.galleryImages.length > 1)) && (
               <section className={styles.gallery}>
-                <h2>Responsive Design</h2>
+                <h2>Project Screens & Responsive Views</h2>
                 <div className={styles.galleryGrid}>
-                  {project.desktopImages?.map((img, i) => (
-                    <img key={`d-${i}`} src={img} alt="Desktop View" className={styles.galleryImage} />
+                  {(project.desktopImages || project.galleryImages?.slice(1))?.map((img, i) => (
+                    <img key={`d-${i}`} src={img} alt={`${project.title} Screen ${i + 1}`} className={styles.galleryImage} loading="lazy" />
                   ))}
                   {project.mobileImages?.map((img, i) => (
-                    <img key={`m-${i}`} src={img} alt="Mobile View" className={styles.mobileGalleryImage} />
+                    <img key={`m-${i}`} src={img} alt={`${project.title} Mobile View ${i + 1}`} className={styles.mobileGalleryImage} loading="lazy" />
                   ))}
                 </div>
               </section>

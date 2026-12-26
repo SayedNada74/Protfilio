@@ -122,7 +122,7 @@ export const Hero: React.FC = () => {
 
             <div className={styles.statItem}>
               <div className={styles.statNumberWrapper}>
-                <span className={styles.statNumber}>15</span>
+                <span className={styles.statNumber}>25</span>
                 <span className={styles.statPlus}>+</span>
               </div>
               <span className={styles.statLabel}>Technologies</span>
@@ -132,10 +132,10 @@ export const Hero: React.FC = () => {
 
             <div className={styles.statItem}>
               <div className={styles.statNumberWrapper}>
-                <span className={styles.statNumber}>2</span>
+                <span className={styles.statNumber}>3</span>
                 <span className={styles.statPlus}>+</span>
               </div>
-              <span className={styles.statLabel}>Years Study</span>
+              <span className={styles.statLabel}>Years Coding</span>
             </div>
           </div>
         </div>

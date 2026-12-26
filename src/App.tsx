@@ -16,6 +16,9 @@ import { PagePreloader } from './components/common/PagePreloader';
 const CaseStudy = lazy(() =>
   import('./pages/CaseStudy').then((m) => ({ default: m.CaseStudy }))
 );
+const NotFound = lazy(() =>
+  import('./pages/NotFound').then((m) => ({ default: m.NotFound }))
+);
 
 function App() {
   return (
@@ -56,6 +59,26 @@ function App() {
                   }
                 >
                   <CaseStudy />
+                </Suspense>
+              }
+            />
+            <Route
+              path="*"
+              element={
+                <Suspense
+                  fallback={
+                    <div
+                      style={{
+                        minHeight: '100vh',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        background: 'var(--bg-primary)',
+                      }}
+                    />
+                  }
+                >
+                  <NotFound />
                 </Suspense>
               }
             />

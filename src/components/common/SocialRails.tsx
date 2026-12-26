@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Github, Linkedin, Instagram, Facebook } from 'lucide-react';
 import { Magnetic } from './Magnetic';
 import styles from './SocialRails.module.css';
@@ -17,8 +17,28 @@ const WhatsAppIcon: React.FC<{ size?: number }> = ({ size = 18 }) => (
 );
 
 export const SocialRails: React.FC = () => {
+  const [hiddenOnShowcase, setHiddenOnShowcase] = useState(false);
+
+  useEffect(() => {
+    const target = document.getElementById('selected-work');
+    if (!target) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setHiddenOnShowcase(entry.isIntersecting);
+      },
+      { threshold: 0.35 }
+    );
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <aside className={styles.socialRails} aria-label="Social and contact links">
+    <aside
+      className={`${styles.socialRails} ${hiddenOnShowcase ? styles.railsHidden : ''}`}
+      aria-label="Social and contact links"
+    >
       {/* Left Rail: Magnetic Social Icons */}
       <div className={styles.leftRail}>
         <div className={styles.iconList}>

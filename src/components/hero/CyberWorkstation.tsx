@@ -243,7 +243,7 @@ export const CyberWorkstation: React.FC = () => {
       </div>
 
       <div className={`${styles.floatingWrapper} ${styles.posNext}`}>
-        <MagneticCard icon="▲" name="Next.js 14" glowColor="#FFFFFF" />
+        <MagneticCard icon="▲" name="Next.js 15+" glowColor="#FFFFFF" />
       </div>
 
       <div className={`${styles.floatingWrapper} ${styles.posTS}`}>

@@ -1,7 +1,8 @@
 import React, { useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { Project } from '../../data/projects';
-import { ArrowUpRight, Github } from 'lucide-react';
+import { ArrowUpRight, Github, FileText } from 'lucide-react';
 import { TechIcon } from '../common/TechIcon';
 import styles from './ProjectCard.module.css';
 
@@ -178,20 +179,33 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
             ))}
           </div>
 
-          {/* GitHub Link */}
-          {project.githubUrl && (
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.githubBtn}
-              title="GitHub Repository"
-              aria-label="View on GitHub"
-            >
-              <Github size={15} />
-              <span>CODE</span>
-            </a>
-          )}
+          {/* Actions: Case Study & GitHub */}
+          <div className={styles.footerActions}>
+            {project.tier === 1 && project.caseStudy && (
+              <Link
+                to={`/projects/${project.id}`}
+                className={styles.caseStudyBtn}
+                title="Read Technical Case Study"
+              >
+                <FileText size={14} />
+                <span>CASE</span>
+              </Link>
+            )}
+
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.githubBtn}
+                title="GitHub Repository"
+                aria-label="View on GitHub"
+              >
+                <Github size={15} />
+                <span>CODE</span>
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </article>

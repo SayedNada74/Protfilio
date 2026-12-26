@@ -3,7 +3,7 @@ import styles from './SkillsMarquee.module.css';
 
 const SKILLS_MARQUEE_ITEMS = [
   'React.js',
-  'Next.js 14',
+  'Next.js 15+',
   'TypeScript',
   'UI/UX Architecture',
   'Three.js 3D Web',
