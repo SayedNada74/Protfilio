@@ -53,8 +53,8 @@ export const AboutSection: React.FC = () => {
             <div className={styles.bioCard}>
               <p className={styles.bioLead}>
                 I'm a 22-year-old <strong>Front-End Developer</strong> and{' '}
-                <strong>UI/UX Designer</strong> from Ismailia, Egypt, currently pursuing
-                my degree at Sinai University, Faculty of Computers and Information (Class of 2026).
+                <strong>UI/UX Designer</strong> from Ismailia, Egypt, and a graduate of
+                Sinai University, Faculty of Computers and Information (Class of 2026).
               </p>
               <p className={styles.bioBody}>
                 I bridge the gap between aesthetic, user-centered design in Figma and
@@ -73,7 +73,7 @@ export const AboutSection: React.FC = () => {
                 <div className={styles.highlightInfo}>
                   <h4>Education</h4>
                   <p>Sinai University</p>
-                  <span>Computers & Info (2022 - 2026)</span>
+                  <span>B.Sc. Computers & Info (2022 - 2026)</span>
                 </div>
               </div>
 

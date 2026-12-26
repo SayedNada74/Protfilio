@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sayed-nada-portfolio.vercel.app/sitemap.xml
+

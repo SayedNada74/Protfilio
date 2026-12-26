@@ -40,7 +40,7 @@ export const CaseStudy: React.FC = () => {
     return (
       <div className="container" style={{ paddingTop: 'var(--space-24)' }}>
         <h2>Project not available for detailed view.</h2>
-        <Link to="/" className={styles.backBtn}>
+        <Link to="/#all-work" className={styles.backBtn}>
           <ArrowLeft size={16} /> Back to Projects
         </Link>
       </div>
@@ -54,7 +54,7 @@ export const CaseStudy: React.FC = () => {
       {/* Hero Section */}
       <header className={styles.header}>
         <div className="container">
-          <Link to="/" className={styles.backBtn}>
+          <Link to="/#all-work" className={styles.backBtn}>
             <ArrowLeft size={16} /> Back to Projects
           </Link>
           
@@ -167,7 +167,7 @@ export const CaseStudy: React.FC = () => {
       <footer className={styles.footer}>
         <div className="container">
           <h2>Ready to explore more?</h2>
-          <Link to="/" className={styles.primaryLink}>
+          <Link to="/#all-work" className={styles.primaryLink}>
             Return to all projects
           </Link>
         </div>

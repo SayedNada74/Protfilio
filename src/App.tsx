@@ -1,6 +1,6 @@
 
-import { Suspense, lazy } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Suspense, lazy, useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { Layout } from './components/layout/Layout';
 import { Hero } from './components/hero/Hero';
 import { ProjectsSection } from './components/projects/ProjectsSection';
@@ -20,11 +20,36 @@ const NotFound = lazy(() =>
   import('./pages/NotFound').then((m) => ({ default: m.NotFound }))
 );
 
+function ScrollToHash() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    if (pathname !== '/' || !hash) return;
+    const id = hash.replace('#', '');
+    const timer = setTimeout(() => {
+      const target = document.getElementById(id);
+      if (!target) return;
+      const lenis = (window as any).lenis;
+      if (lenis) {
+        lenis.scrollTo(target, { offset: -70, duration: 1 });
+      } else {
+        const y = target.getBoundingClientRect().top + window.pageYOffset - 70;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }, 80);
+
+    return () => clearTimeout(timer);
+  }, [pathname, hash]);
+
+  return null;
+}
+
 function App() {
   return (
     <LenisScroller>
       <PagePreloader />
       <Router>
+        <ScrollToHash />
         <Cursor />
         <Layout>
           <Routes>
