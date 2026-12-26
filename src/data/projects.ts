@@ -32,7 +32,7 @@ export const projects: Project[] = [
     tier: 1,
     year: 'October 2026',
     shortDescription:
-      'A high-performance modern streetwear and athletic apparel e-commerce platform built with Next.js, featuring dynamic collection drops, an interactive bag drawer, and cash-on-delivery checkout.',
+      'A high-performance Egyptian streetwear and athletic lifestyle e-commerce platform built with Next.js, featuring Drop 01 releases, collection showcases, Run Pass community events, an interactive bag drawer, and cash-on-delivery checkout.',
     technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     featuredImage: '/projects/DBLKK/1.jpg',
     galleryImages: [
@@ -46,11 +46,11 @@ export const projects: Project[] = [
       problem:
         'Modern Egyptian streetwear brands require an agile, ultra-fast online shopping presence with dynamic inventory drops, frictionless mobile cart drawers, and local cash-on-delivery checkout workflows.',
       solution:
-        'Architected a sleek, responsive e-commerce platform using Next.js with fluid micro-interactions, real-time cart state management, and an elevated dark/light athletic visual identity.',
+        'Architected a sleek, responsive e-commerce platform using Next.js with fluid Framer Motion interactions, real-time cart state management, and an elevated dark/light athletic visual identity.',
       architecture:
-        'Engineered with Next.js App Router for optimal rendering, Tailwind CSS for brand styling, and modular components for product customization and bag drawer.',
+        'Engineered with Next.js App Router, React, TypeScript, Tailwind CSS, Framer Motion, Lucide icons, and Vercel Analytics.',
       impact:
-        'Delivered a frictionless shopping experience with sub-second page transitions, high-conversion UI, and mobile-first checkout readiness.',
+        'Delivered a frictionless shopping experience with sub-second page transitions, high-conversion UI, and mobile-first checkout readiness across Egyptian governorates.',
     },
   },
   {
@@ -60,8 +60,8 @@ export const projects: Project[] = [
     tier: 1,
     year: 'October 2026',
     shortDescription:
-      'A comprehensive digital pharmacy and healthcare e-commerce platform featuring online prescription uploads, real-time product filtering across medical brands, an interactive cart drawer, and 24/7 hotline integration.',
-    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'REST APIs'],
+      'A comprehensive 24/7 digital pharmacy and healthcare e-commerce platform featuring online prescription photo uploads, brand & category filtering, an interactive cart and wishlist drawer, and WhatsApp consultation.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     featuredImage: '/projects/Dr-Rasha-Pharmacy/1.jpg',
     galleryImages: [
       '/projects/Dr-Rasha-Pharmacy/1.jpg',
@@ -77,20 +77,20 @@ export const projects: Project[] = [
       solution:
         'Engineered a full-featured digital pharmacy web application with direct prescription photo upload workflows, brand-based filtering, instant cart management, and 24/7 customer care channels.',
       architecture:
-        'Built with Next.js App Router for server-rendered performance, responsive RTL Arabic typography, modular catalog search components, and streamlined order checkout.',
+        'Built with Next.js App Router, React, TypeScript, Tailwind CSS, Framer Motion, responsive RTL Arabic typography, and modular catalog search components.',
       impact:
         'Simplified digital healthcare access for patients with instant prescription processing, transparent pricing, and rapid doorstep delivery coordination.',
     },
   },
   {
     id: 'aquasmart',
-    title: 'AquaSmart Dashboard',
-    type: 'AI-Powered Water Analytics Platform',
+    title: 'AquaSmart AI',
+    type: 'AI-Powered Fish Farm Management Platform',
     tier: 1,
     year: 'From Sep 2025 To Jul 2026',
     shortDescription:
-      'An intelligent web platform monitoring real-time municipal water consumption, detecting anomalies with AI, and visualizing massive time-series sensor telemetry.',
-    technologies: ['React', 'Next.js', 'Tailwind CSS', 'Recharts', 'TypeScript', 'Figma'],
+      'An intelligent full-stack aquaculture platform for fish farms monitoring real-time pond water quality (pH, oxygen, ammonia, temperature), detecting anomalies via TensorFlow Lite, and providing Gemini AI diagnostics.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Firebase', 'Recharts'],
     featuredImage: '/projects/hero-aquasmart.png',
     galleryImages: [
       '/projects/hero-aquasmart.png',
@@ -108,24 +108,24 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/SayedNada74/aquasmart-ai',
     caseStudy: {
       problem:
-        'Organizations struggle to monitor massive volumes of water consumption data and identify leaks or anomalies in real-time before costly damage occurs.',
+        'Fish farms in Egypt risk sudden stock losses when pond water parameters (dissolved oxygen, pH, ammonia, temperature) drift outside safe thresholds without real-time alerts or diagnostic insights.',
       solution:
-        'Engineered an enterprise analytics dashboard that aggregates telemetry data, runs anomaly detection models, and serves interactive visualizations.',
+        'Engineered a decoupled aquaculture platform combining a Next.js analytics dashboard with Firebase Realtime Database, Python/TensorFlow Lite anomaly inference, Google Gemini AI diagnostics, automated PDF reports, and Telegram alerts.',
       architecture:
-        'Built with Next.js SSR for rapid loading, custom Recharts visualizers, and responsive layout systems tested across mobile and desktop viewports.',
+        'Built with Next.js, TypeScript, Tailwind CSS, Recharts, Three.js, Framer Motion, GSAP, and jsPDF on the frontend synced with Firebase Realtime Database and a Python TFLite AI worker.',
       impact:
-        'Cut anomaly detection response times from hours to seconds with clear visual alerts and automated reporting.',
+        'Cut water-quality anomaly response times from hours to seconds with live pond telemetry, predictive AI alerts, and automated health reporting.',
     },
   },
   {
     id: 'sinai-tech-portal',
-    title: 'Sinai Tech Portal',
-    type: 'Academic Portal & Resource Hub',
+    title: 'Sinai Tech Portal (SU IT Guide)',
+    type: 'Smart Academic Portal & GPA Planner',
     tier: 1,
     year: 'From Jul 2026 To Sep 2026',
     shortDescription:
-      'A comprehensive educational portal serving students and faculty at Sinai University with real-time academic resources, schedules, and developer documentation.',
-    technologies: ['React', 'TypeScript', 'CSS Modules', 'REST APIs', 'Supabase'],
+      'A comprehensive bilingual academic platform for Sinai University IT & Computer Science students featuring a dynamic GPA calculator, study plan tracker, course prerequisites guide, academic bylaws, and career roadmaps.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'GSAP'],
     featuredImage: '/projects/hero-sinai-portal.png',
     galleryImages: [
       '/projects/hero-sinai-portal.png',
@@ -140,22 +140,24 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/SayedNada74/sinai-tech-portal',
     caseStudy: {
       problem:
-        'Faculty students lacked a unified digital portal to access technical courses, schedules, and university announcements smoothly on mobile and desktop.',
+        'IT & Computer Science students lacked a unified digital portal to calculate GPA, navigate credit-hour prerequisites, track study plans, and review academic bylaws cleanly on mobile and desktop.',
       solution:
-        'Architected a lightning-fast web hub with responsive navigation, instant search, and real-time updates for over hundreds of active students.',
+        'Architected a bilingual (Arabic/English) smart academic hub with Next.js, Supabase cloud sync & RLS security, interactive GPA planning, course prerequisite mapping, and career roadmaps.',
+      architecture:
+        'Built with Next.js App Router, React, TypeScript, Tailwind CSS v4, Supabase, GSAP, Framer Motion, and Jose JWT.',
       impact:
-        'Elevated student engagement and centralized critical academic workflows into a single cohesive interface.',
+        'Elevated student engagement and centralized GPA calculation, study planning, and academic workflows into a single cohesive platform.',
     },
   },
   {
     id: 'grand-cafe',
     title: 'Grand Cafe Platform',
-    type: 'E-Commerce & Digital Menu Experience',
+    type: 'Interactive Café Showcase & Digital Menu',
     tier: 1,
     year: 'August 2026',
     shortDescription:
-      'An interactive digital ordering system and dynamic menu application crafted for a luxury café, featuring fluid animations and tactile product presentation.',
-    technologies: ['React', 'Tailwind CSS', 'Framer Motion', 'REST APIs', 'Responsive UI'],
+      'An interactive digital menu and hospitality showcase for Grand Café in Ismailia, featuring indoor/outdoor seating toggles, signature hot & cold drinks galleries, study spaces, and event reservations.',
+    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion'],
     featuredImage: '/projects/Grand Cafe/1.png',
     galleryImages: [
       '/projects/Grand Cafe/1.png',
@@ -170,22 +172,54 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/SayedNada74/Grand-Cafe',
     caseStudy: {
       problem:
-        'Traditional static digital menus lacked interactive appeal, ordering speed, and seamless mobile responsiveness for customer tables.',
+        'Local hospitality venues needed an inviting, mobile-first digital menu and interactive showcase highlighting drinks, ambiance, study zones, and reservation inquiries.',
       solution:
-        'Engineered a fluid, appetizing digital menu with real-time filtering, instant item previews, and frictionless mobile ordering flow.',
+        'Engineered a warm Egyptian-Arabic interactive café showcase with indoor/outdoor seating previews, categorized signature drinks, fluid Framer Motion transitions, and responsive layouts.',
+      architecture:
+        'Built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide icons, and Vercel Analytics.',
       impact:
-        'Enhanced customer ordering speed and delivered a premium hospitality digital presence.',
+        'Elevated brand presence for Grand Café in Ismailia and made menu discovery and event booking effortless across mobile and desktop devices.',
+    },
+  },
+  {
+    id: 'athar',
+    title: 'Athar (أَثَر) — Islamic Digital Sanctuary',
+    type: 'Ad-Free Islamic Platform & PWA',
+    tier: 1,
+    year: 'November 2026',
+    shortDescription:
+      'An ad-free Islamic platform built as a Sadqah Jariyah featuring the 604-page Medina Mushaf with audio recitations, authenticated Hadith collections, Hisn al-Muslim (132 chapters), Asmaul Husna, Hijri calendar, and interactive Tasbih.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    featuredImage: '/projects/Athar/1.png',
+    galleryImages: [
+      '/projects/Athar/1.png',
+      '/projects/Athar/2.png',
+      '/projects/Athar/3.png',
+      '/projects/Athar/4.png',
+      '/projects/Athar/5.png',
+    ],
+    liveUrl: 'https://athar-official.vercel.app/',
+    githubUrl: 'https://github.com/SayedNada74/-Athar-',
+    caseStudy: {
+      problem:
+        'Many digital Quran and Adhkar websites suffer from intrusive advertisements, cluttered layouts, and heavy interfaces that distract users during worship and daily remembrance.',
+      solution:
+        'Engineered a calm, distraction-free Islamic platform with Next.js App Router featuring the complete 604-page Medina Mushaf, verified Hadith collections, Hisn al-Muslim (132 chapters), Ruqyah, Duas, and an interactive Tasbih counter with shareable image cards.',
+      architecture:
+        'Built with Next.js, React, TypeScript, Tailwind CSS, Framer Motion, html-to-image for shareable verse cards, PWA web manifest, and Vercel Analytics.',
+      impact:
+        'Delivered a zero-ad spiritual sanctuary with instant Arabic search, responsive typography (Cairo & Amiri), and seamless mobile/desktop accessibility.',
     },
   },
   {
     id: 'buildify-website',
-    title: 'Buildify Studio Website',
-    type: 'Modern Architecture & Construction Firm',
+    title: 'Buildify Digital Studio',
+    type: 'Digital Studio & Product Engineering Agency',
     tier: 2,
-    year: 'July 2026',
+    year: 'August 2026',
     shortDescription:
-      'A high-conversion landing page and interactive showcase for an architectural firm with bold typography and smooth layout reveals.',
-    technologies: ['HTML5', 'CSS3', 'JavaScript', 'GSAP', 'Responsive Design'],
+      'A bilingual digital studio and web engineering agency platform showcasing high-performance product development, mobile-first UX, SEO architecture, and interactive project case studies.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     featuredImage: '/projects/hero-buildify.png',
     galleryImages: [
       '/projects/hero-buildify.png',
@@ -199,13 +233,13 @@ export const projects: Project[] = [
   },
   {
     id: 'ziko-portfolio',
-    title: 'Ziko Portfolio',
-    type: 'Interactive Creative Developer Portfolio',
+    title: 'Ziko Portfolio (Zakaria Yahia)',
+    type: 'Documentary & Street Photographer Portfolio',
     tier: 2,
-    year: 'May 2026',
+    year: 'July 2026',
     shortDescription:
-      'A bespoke portfolio experience highlighting smooth scroll physics, custom typography, and dynamic WebGL shaders.',
-    technologies: ['React', 'Three.js', 'Lenis Scroll', 'Tailwind CSS'],
+      'A cinematic visual storytelling portfolio for Egyptian documentary and street photographer Zakaria Yahia, featuring Lenis smooth physics, GSAP transitions, and a custom Express admin CMS.',
+    technologies: ['React', 'Vite', 'Tailwind CSS', 'GSAP', 'Lenis Scroll', 'Node.js'],
     featuredImage: '/projects/hero-ziko.png',
     galleryImages: [
       '/projects/hero-ziko.png',
@@ -224,7 +258,7 @@ export const projects: Project[] = [
     tier: 3,
     year: 'December 2025',
     shortDescription:
-      'Complete end-to-end mobile design system in Figma for the AquaSmart ecosystem, featuring dark mode telemetry and consumer usage metrics.',
+      'Complete end-to-end mobile design system in Figma for the AquaSmart AI aquaculture ecosystem, featuring dark mode pond telemetry, sensor alerts, and AI diagnostic metrics.',
     technologies: ['Figma', 'Mobile UI', 'Prototyping', 'Design Tokens'],
     featuredImage: '/projects/hero-aquasmart-ui.png',
     galleryImages: [
@@ -237,28 +271,6 @@ export const projects: Project[] = [
       '/projects/AquaSmart App UI/6.png',
     ],
     designUrl: 'https://www.figma.com/design/1eeKfGbPhuLfHzFZf2gVUs/AquaSmart-App-UI',
-  },
-  {
-    id: 'food-app-ui',
-    title: 'Food Delivery Mobile UI',
-    type: 'Mobile Application Prototype',
-    tier: 3,
-    year: 'October 2025',
-    shortDescription:
-      'A vibrant, user-centric mobile UI design with high-fidelity prototypes, interactive checkout flows, and custom iconography.',
-    technologies: ['Figma', 'UI Design', 'Wireframing', 'User Flows'],
-    featuredImage: '/projects/hero-food-ui.png',
-    galleryImages: [
-      '/projects/hero-food-ui.png',
-      '/projects/Food App UI/1.png',
-      '/projects/Food App UI/2.png',
-      '/projects/Food App UI/3.png',
-      '/projects/Food App UI/4.png',
-      '/projects/Food App UI/5.png',
-      '/projects/Food App UI/6.png',
-      '/projects/Food App UI/7.png',
-    ],
-    designUrl: 'https://www.figma.com/design/2P5s1k8Y6FCfxqGOGveXb1/Food-App-UI',
   },
   {
     id: 'sinai-tech-portal-ui',
@@ -282,46 +294,5 @@ export const projects: Project[] = [
       '/projects/Sinai-Tech-Portal UI/8.webp',
     ],
     designUrl: 'https://www.figma.com/design/fhQGg86bQ5MVpPLNONXJ33/Sinai-Tech-Portal-UI',
-  },
-  {
-    id: 'buildify-post-ui',
-    title: 'Buildify Post Templates',
-    type: 'Marketing & Brand Kit Design',
-    tier: 3,
-    year: 'Jul 2026',
-    shortDescription:
-      'High-impact social media, branding, and promotional design templates for Buildify Studio.',
-    technologies: ['Figma', 'Branding', 'Typography'],
-    featuredImage: '/projects/hero-buildify-post-ui.png',
-    galleryImages: [
-      '/projects/hero-buildify-post-ui.png',
-      '/projects/Buildify Post UI/1.png',
-      '/projects/Buildify Post UI/2.png',
-      '/projects/Buildify Post UI/3.png',
-      '/projects/Buildify Post UI/4.png',
-      '/projects/Buildify Post UI/5.png',
-      '/projects/Buildify Post UI/6.png',
-    ],
-    designUrl: 'https://www.figma.com/design/gxb3xa8ldrILRlpe0FRJCv/Buildify-Post-Templete',
-  },
-  {
-    id: 'skill-swap-hub-ui',
-    title: 'Skill Swap Hub UI',
-    type: 'Peer-to-Peer Knowledge Platform',
-    tier: 3,
-    year: 'April 2026',
-    shortDescription:
-      'Comprehensive design system connecting learners and experts to swap skills with real-time session booking and rating cards.',
-    technologies: ['Figma', 'UX Research', 'Prototyping'],
-    featuredImage: '/projects/hero-skillswap-ui.png',
-    galleryImages: [
-      '/projects/hero-skillswap-ui.png',
-      '/projects/Skill Swap Hub UI/1.png',
-      '/projects/Skill Swap Hub UI/2.png',
-      '/projects/Skill Swap Hub UI/3.png',
-      '/projects/Skill Swap Hub UI/4.png',
-      '/projects/Skill Swap Hub UI/5.png',
-    ],
-    designUrl: 'https://www.figma.com/design/HTAjG3JNtcruHLyh3Q7Tl4/Skill-Swap-Hub',
   },
 ];

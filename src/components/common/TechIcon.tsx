@@ -142,6 +142,48 @@ export const TechIcon: React.FC<TechIconProps> = ({ name, size = 18 }) => {
     );
   }
 
+  // Firebase
+  if (normalized.includes('firebase')) {
+    return (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+        <path d="M5 17.5L7.5 3.5L11.5 11L15.5 6.5L19 17.5L12 21.5L5 17.5Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+        <path d="M5 17.5L15.5 6.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
+  // Recharts / Data Visualization
+  if (normalized.includes('recharts') || normalized.includes('chart')) {
+    return (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+        <path d="M4 20H20" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+        <path d="M7 16V11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        <path d="M12 16V7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        <path d="M17 16V9" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
+  // Vite
+  if (normalized.includes('vite')) {
+    return (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+        <path d="M21 4L12 20L3 4L12 7L21 4Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+        <path d="M13.5 7.5L10.5 13H13.5L11.5 17" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+
+  // Python / AI / TFLite
+  if (normalized.includes('python') || normalized.includes('tensorflow') || normalized.includes('gemini')) {
+    return (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.5" />
+        <path d="M12 3V5M12 19V21M3 12H5M19 12H21M5.6 5.6L7 7M17 17L18.4 18.4M18.4 5.6L17 7M7 17L5.6 18.4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
   // Default Code / Tool
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none">

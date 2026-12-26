@@ -15,6 +15,7 @@ export const ProjectsSection: React.FC = () => {
     'dr-rasha-pharmacy',
     'aquasmart',
     'sinai-tech-portal',
+    'athar',
     'grand-cafe',
     'ziko-portfolio',
     'buildify-website',
