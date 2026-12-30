@@ -19,7 +19,7 @@ export const ProjectsSection: React.FC = () => {
     'sinai-tech-portal',
     'athar',
     'grand-cafe',
-    'ziko-portfolio',
+    'zakaria-yahia-portfolio',
     'buildify-website',
   ];
 
